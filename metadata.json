@@ -1,0 +1,7 @@
+{
+  "name": "Account Checker",
+  "description": "WebView Account Checker app built from Myapp_finder repository",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
